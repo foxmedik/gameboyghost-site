@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-05",
+  "updated": "2026-12-23",
   "note": "Site-level rollup. Placeholder shape; mbpublish will overwrite `segments[]` from gate records + the latest publication. `num`, `result`, `note` are the live surfaces; the tagline/framing stay in the page.",
   "segments": [
     {
@@ -12,9 +12,9 @@
     {
       "id": "S1",
       "label": "",
-      "num": "294/294",
-      "result": "sealed, 294/294",
-      "note": "bar raised to <strong>97%</strong>, and held."
+      "num": "299/300",
+      "result": "sealed, 299/300",
+      "note": "bar raised to <strong>97%</strong>. One run got stuck, and it is counted."
     },
     {
       "id": "S2",
@@ -28,10 +28,17 @@
       "label": "",
       "num": "250/250",
       "result": "oracle & student certified 250/250",
-      "note": "the student is a faithful copy of the oracle — <strong>not a new capability</strong>, stated up front."
+      "note": "the student is a copy of the oracle — <strong>not a new capability</strong>. Its inputs are built with the oracle's own rules, so matching it is expected."
     },
     {
-      "id": "S4–S18",
+      "id": "S4",
+      "label": "",
+      "num": "250/250",
+      "result": "oracle, development run",
+      "note": "not certified yet, and the student is not trained."
+    },
+    {
+      "id": "S5–S18",
       "label": "",
       "num": "not started",
       "result": "not started",
