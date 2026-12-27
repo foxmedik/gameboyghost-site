@@ -86,6 +86,7 @@ p { margin: 0 0 1rem; }
 
 /* ---- hero media (before / after) ---- */
 .hero-media { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
+.hero-media.single { grid-template-columns: minmax(0, 480px); }
 .hero-media figure { margin: 0; }
 .hero-media video, .hero-media img {
   width: 100%;

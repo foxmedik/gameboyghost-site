@@ -2,6 +2,14 @@
   "note": "Verified gameplay clips. mbpublish will regenerate this from dev-smoke/<task>/media-manifest.json. Each clip is re-rendered from one boot-state load and hash-checked against the recorded run.",
   "clips": [
     {
+      "title": "Beating Rolling Bones",
+      "webm": "/media/2026-12-27/s17-rolling-bones.webm",
+      "poster": "/media/2026-12-27/s17-rolling-bones-poster.png",
+      "gif": "/media/2026-12-27/s17-rolling-bones.gif",
+      "speed": "real time",
+      "caption": "The oracle fights Tail Cave's mini-boss. It jumps the spiked bar, then swings where the boss is about to be. No hits taken, no saved states: this run started at Link's house. The rules are hand-written, not a trained model."
+    },
+    {
       "title": "The oracle plays S3",
       "webm": "/media/2026-10-04/hero-s3-full.webm",
       "poster": "/media/2026-10-04/hero-s3-full-poster.png",

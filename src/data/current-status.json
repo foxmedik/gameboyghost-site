@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "note": "Site-level rollup. Placeholder shape; mbpublish will overwrite `segments[]` from gate records + the latest publication. `num`, `result`, `note` are the live surfaces; the tagline/framing stay in the page.",
   "segments": [
     {
@@ -28,20 +28,62 @@
       "label": "",
       "num": "250/250",
       "result": "oracle & student certified 250/250",
-      "note": "the student is a copy of the oracle — <strong>not a new capability</strong>. Its inputs are built with the oracle's own rules, so matching it is expected."
+      "note": "the student is a copy of the oracle — <strong>not a new capability</strong>. It is still the only trained model in the chain."
     },
     {
       "id": "S4",
-      "label": "",
+      "label": "back to the witch",
       "num": "250/250",
-      "result": "oracle, development run",
-      "note": "not certified yet, and the student is not trained."
+      "result": "oracle, 250/250 in development",
+      "note": "not certified yet, and its student is not trained."
     },
     {
-      "id": "S5–S18",
-      "label": "",
+      "id": "S5–S9",
+      "label": "magic powder → second dungeon key",
+      "num": "250/250 each",
+      "result": "oracle certified, 250/250 each",
+      "note": "hand-written rules, no trained model. The same 6 of 256 starts always fail early, in S0 or S1, and are counted."
+    },
+    {
+      "id": "S10",
+      "label": "the north lock",
+      "num": "250/250",
+      "result": "oracle certified, 250/250",
+      "note": "same rules, same 6 early failures."
+    },
+    {
+      "id": "S11",
+      "label": "the block and the Spiked Beetles",
+      "num": "250/250",
+      "result": "oracle, 250/250 on all 256 starts",
+      "note": "passed on 27 December; its certificate is next. Link took a hit in 3 of the 250 runs."
+    },
+    {
+      "id": "S12–S16",
+      "label": "Roc's Feather → the last lock",
+      "num": "development",
+      "result": "oracle, development runs",
+      "note": "in each final development batch, every run that got that far finished. S16 took a hit in 2 of 194 runs. The full 256-start test is still to come."
+    },
+    {
+      "id": "S17",
+      "label": "Rolling Bones, the mini-boss",
+      "num": "new",
+      "result": "oracle, first runs",
+      "note": "195 of 195 first runs beat it without being hit. The official development run is still to come. <a href=\"/watch/\">Watch the fight</a>."
+    },
+    {
+      "id": "S18",
+      "label": "open the boss door",
       "num": "not started",
       "result": "not started",
+      "note": "the last stretch of the current plan."
+    },
+    {
+      "id": "Students, S4 on",
+      "label": "",
+      "num": "not trained",
+      "result": "not trained",
       "note": "this is where the real question — can a student <em>exceed</em> its teacher — begins."
     }
   ]
