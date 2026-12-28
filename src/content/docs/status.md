@@ -27,7 +27,7 @@ GameBoyGhost is one system at **three layers**:
 | S4 student | code written, **no model trained** |
 | S5–S9 oracle | **certified 250/250 each** (2026-12-24 to 2026-12-27), same 6 prefix-failures |
 | S10 oracle | **certified 250/250** (2026-12-27), same 6 prefix-failures |
-| S11 oracle | **250/250** in the full 256-start run (2026-12-27), same 6 prefix-failures. Certificate not issued yet |
+| S11 oracle | **certified 250/250** (2026-12-28), same 6 prefix-failures |
 | S12–S16 oracle | built. Development runs on 200 starts each: S12 194/194, S13 194/194, S14 195/195, S15 195/195, S16 194/194 of the runs that got that far. Not certified |
 | S17 oracle | built (2026-12-27). First runs: 195/195 beat Rolling Bones. The official development run is still to come |
 | S18 oracle | not started: open the boss door |

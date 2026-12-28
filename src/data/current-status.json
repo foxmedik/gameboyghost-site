@@ -55,8 +55,8 @@
       "id": "S11",
       "label": "the block and the Spiked Beetles",
       "num": "250/250",
-      "result": "oracle, 250/250 on all 256 starts",
-      "note": "passed on 27 December; its certificate is next. Link took a hit in 3 of the 250 runs."
+      "result": "oracle certified, 250/250 qualified; 6 of 256 starts failed earlier",
+      "note": "the 6 failed in S0 or S1, before S11 began. Link took a hit in 3 of the 250 runs."
     },
     {
       "id": "S12–S16",
